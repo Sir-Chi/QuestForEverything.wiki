@@ -3,8 +3,8 @@ As the Small Biomes version of Q4E uses Minecraft's experimental custom dimensio
 Here I will take you through the steps so that you can change the seed.
 
 1) Find your datapack folder for the world you're using (you can do this step when you're creating a new world and adding the datapack in).
-2) Go to through the following folders to get to the file "Quest For Everything" then "data" then "minecraft" then "dimension" then find the file called "overworld.json"
-3) Open that file (using notepad, notepad++, YSCode or another similar editor).
+2) Go through the following folders to get to the file "Quest For Everything" then "data" then "minecraft" then "dimension" then find the file called "overworld.json"
+3) Open that file (using notepad, notepad++, VSCode or another similar editor).
 4) Upon opening you should see, at the top, two lines called "seed". Change the number here to be the seed you'd like to use.  
 **NOTE** that both numbers have to be the same and be valid minecraft seeds.
 5) Save the file and you're good to go.
